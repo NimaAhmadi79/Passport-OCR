@@ -1,3 +1,9 @@
 /dbparameter.py
 /reduced quality image
 /images
+
+# Python compiled artifacts — never commit these
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
